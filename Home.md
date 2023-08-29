@@ -1,1 +1,1 @@
-https://startbootstrap.com/themes/portfolio-resume?showPro=false
+https://startbootstrap.com/themes?showPro=false
